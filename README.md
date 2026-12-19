@@ -1,8 +1,8 @@
 # InfoSpeechNet: Informativeness-Aware Multimodal Fusion with Speech and Language Foundation Models for Alzheimer's Disease Detection
 
-This repository contains the official implementation of **InfoSpeechNet**, a multimodal framework for Alzheimer's disease (AD) detection using speech and language foundation models.
+This is the official project repository for **InfoSpeechNet**, a multimodal framework for Alzheimer's disease (AD) detection using speech and language foundation models.
 
-The complete source code and related resources will be publicly released upon acceptance of the manuscript.
+This repository provides selected research resources, including data preprocessing scripts, feature extraction implementations, and supplementary materials.
 
 ---
 
@@ -12,9 +12,17 @@ Supplementary information for this manuscript is available in the file [Suppleme
 
 ---
 
-## Code and Data Availability
+## Code Availability
 
-The datasets used in this study are publicly available from their respective data providers under specific access requirements and data-use agreements.
+Data preprocessing and feature extraction scripts are provided to facilitate academic research and methodological understanding.
+
+The complete model implementation and trained model weights are not publicly available due to ongoing technology commercialization.
+
+---
+
+## Data Availability
+
+The datasets used in this study are available from their respective data providers, subject to applicable access requirements and data-use agreements.
 
 - **ADReSS dataset**  
   Available through the DementiaBank platform:  
@@ -38,35 +46,48 @@ Access to DementiaBank datasets requires membership and approval for research us
 
 ## Requirements
 
-The implementation is based on Python and PyTorch.
+The provided scripts are based on Python and PyTorch and primarily use the following dependencies:
 
-- Python >= 3.8
-- PyTorch == 1.10.2
-- PyTorch Geometric
+- Python
+- PyTorch
+- Transformers
 - scikit-learn
 - NumPy
-
-Additional dependencies will be provided together with the released code.
+- pandas
+- librosa
+- tqdm
 
 ---
 
 ## Data Preparation
 
-The datasets should be downloaded from their corresponding official sources and prepared according to the preprocessing pipeline described in the paper.
+The datasets should be obtained from their respective official sources and prepared according to the preprocessing pipeline described in the manuscript.
 
-Detailed instructions for:
-- speech preprocessing,
-- feature extraction,
-- model training,
-- and evaluation
+The provided scripts support:
+
+- Speech and transcript preprocessing
+- Acoustic and linguistic feature extraction
+- Feature organization and storage
+
+---
+
+## Contact and Collaboration
+
+We welcome academic collaborations, clinical validation partnerships, and technology commercialization opportunities related to InfoSpeechNet.
+
+For research collaborations, data access inquiries, technology licensing, or other partnership opportunities, please contact us at:
+
+**Email:** [haoran.luo@polyu.edu.hk]
+
+Access to research data and proprietary resources is subject to applicable ethical approvals, data-use agreements, and intellectual property arrangements.
 
 ---
 
 ## Disclaimer
 
-This repository is intended for **academic research purposes only**.
+The publicly available resources in this repository are intended for **academic research purposes**.
 
-The proposed method has not been approved as a clinical diagnostic tool and should not be used for medical decision-making.
+The proposed method has not been approved as a clinical diagnostic tool and should not be used for clinical decision-making.
 
 ---
 
@@ -79,3 +100,5 @@ We sincerely thank all dataset providers, participants, and collaborators for ma
 ---
 
 ## Citation
+
+If you find InfoSpeechNet or the provided research resources useful in your work, please cite the associated publication.
